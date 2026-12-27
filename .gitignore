@@ -1,0 +1,27 @@
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+
+# Kurulumla gelen dosyalar
+node_modules/
+
+# Sırlar: asla commit'lenmez
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.jks
+*.keystore
+*.mobileprovision
+
+# Yerel veritabanları
+*.db
+*.sqlite
+*.sqlite3
+
+# Playwright testinin ürettiği ekran görüntüleri
+03-Demo/test/*.png

@@ -1,0 +1,48 @@
+MINO ISLAND  •  SAMUR KOYU
+Oynanabilir demo  /  0.1  /  23 Aralık 2026
+
+ÖNCE OYNA
+
+1. ZIP’i aç. Mino’yu görmek için OYNA.html dosyasına çift tıkla.
+   Mac’te Chrome ile açabilirsin. İnternet, hesap ve kurulum gerekmez.
+2. İki dala dokun veya bir dalı diğerine sürükle. İki tahtadan bir sal yap.
+   Salı Mino’ya gönder, yuvayı ve yerini seç. Çatıyı değiştirmek için yuvaya dokun.
+3. Köprüye git. Sudaki dala dokun, Mino dalı getirsin. Kırık köprüyü tamamla.
+   İki anıyı görmek için sağ üstteki albümü aç. Köprüye dokunup Mino’yu gezdir.
+4. Baştan başlamak için sağ üstteki dişliden “Baştan başla” seçeneğini onayla.
+   Kayıt, tarayıcı izin verdiğinde aynı dosyada ve aynı tarayıcıda devam eder.
+   Dosya taşınırsa, veriler temizlenirse veya özel pencere kapanırsa kayıt kaybolabilir.
+
+GELİŞTİRMEYE NEREDEN BAŞLAYABİLİRSİN?
+
+Tarayıcı demosunun tam kaynağı 03-Demo/web altında. Doğrudan index.html dosyasını
+açarak yaptığın değişiklikleri dene. OYNA.html tek dosyalık dağıtım çıktısı.
+Güncellemek için mino-game klasöründe Node.js ile şu komutu çalıştır.
+
+node 03-Demo/build.cjs
+
+• game.js   — Görevler, eşleştirme, hareketler, ekranlar ve yerel kayıt.
+• style.css — Yerleşim, görsel efektler ve küçük ekran düzeni.
+• sound.js  — Çevrimdışı Web Audio sesleri.
+• assets/   — Ayrı oyun nesneleri, sahneler ve Nunito yazı tipi lisansı.
+• 03-Demo/test/flow.cjs — Playwright ile tekrar çalıştırılabilir uçtan uca test.
+  Test için 03-Demo dizininde npm install --no-save playwright ve npx playwright
+  install chromium çalıştır. Ardından node test/flow.cjs komutunu kullan.
+  SOURCE=1 node test/flow.cjs doğrudan web/index.html dosyasını sınar.
+
+UNITY İLE DEVAM EDECEKSEN
+
+03-Demo/UnityProject klasörünü Unity Hub'a ekle. İçindeki README.md yol gösterir.
+Assets/Mino/Scenes/SamurKoyu.unity sahnesinde Play düğmesine bas.
+Bu ayrı bir 3D uygulamadır. Modeller C# ile üretilir. Tarayıcıdaki çizimlerle
+birebir aynı görünmez. İki sürümün ilerleme kayıtları ayrı tutulur.
+
+KAPSAM
+
+01-Arastirma klasöründe ilk tasarım raporu ve demoya ilişkin araştırma notları var.
+02-Gorseller altında tam çözünürlüklü PNG dosyaları yer alır. Görseller proje için
+yapay zekâ ile üretildi. Marka adı ve görseller için ticari uygunluk incelemesi yapılmadı.
+Bu paket iki görevlik çevrimdışı demodur. Çevrimiçi arkadaş bağlantısı, satın alma,
+reklam, mağaza yayını ve Android/iOS kurulum paketi kapsam dışında kaldı.
+Tarayıcı testleri Chromium’da simüle edilen ekranlarla yapıldı. Unity 6 editörü,
+fiziksel telefon ve çocuklarla kullanılabilirlik denemeleri henüz yapılmadı.

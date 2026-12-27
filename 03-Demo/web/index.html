@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#67ddef">
+<title>Mino Island • Samur Koyu</title>
+<link rel="icon" href="assets/mino.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game" aria-label="Mino Island">
+  <div id="scenery"></div>
+  <div id="glints" aria-hidden="true"></div>
+  <div id="scene"></div>
+  <header>
+    <img id="logo" alt="Mino Island" src="assets/wordmark.webp">
+    <div id="trail" aria-label="Görevlerde ilerleme"></div>
+    <nav>
+      <button class="round" id="album" aria-label="Anı albümü"></button>
+      <button class="round" id="sound" aria-label="Ses"></button>
+      <button class="round" id="settings" aria-label="Ayarlar"></button>
+    </nav>
+  </header>
+  <div id="prompt" role="status" aria-live="polite"></div>
+  <div id="effects" aria-hidden="true"></div>
+</main>
+<dialog id="dialog" aria-labelledby="heading"></dialog>
+<noscript>Oyunu açmak için tarayıcıda JavaScript etkin olmalı.</noscript>
+<script src="sound.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
