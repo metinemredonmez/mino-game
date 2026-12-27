@@ -2,6 +2,8 @@
 
 Proje tanımı, kurulum, build ve test komutları [README.md](README.md) içinde.
 
+Sıradaki işler [YAPILACAKLAR.md](YAPILACAKLAR.md) içinde. Oturum başında oku ve ilk açık maddeyi kullanıcıya hatırlat.
+
 ## GitHub çalışma kuralları
 
 - Projenin aslı GitHub'dadır (https://github.com/metinemredonmez/mino-game), lokal klasör geçici kopyadır.
